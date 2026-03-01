@@ -25,10 +25,38 @@ The PoC integrates the following data structures:
 
 ## Files
 
-- `inventory_poc.py` – Main PoC implementation + demo test cases.
+- `Group6_Phase2.py` – Main PoC implementation + demo test cases.
 
 ## How to Run
 
-### 1) Run Demo Test Cases
+### 1. Run Demo Test Cases
 ```bash
-python inventory_poc.py
+python Group6_Phase2.py
+
+# Phase 3 – Optimization, Scaling, and Final Evaluation  
+Dynamic Inventory Management System
+
+## Overview
+
+Phase 3 focuses on optimizing the Phase 2 proof-of-concept implementation and evaluating its scalability. The primary goal of this phase is to improve structural efficiency, reduce performance bottlenecks, and compare results against the Phase 2 implementation.
+
+## Key Improvements Over Phase 2
+
+- Replaced the unbalanced Binary Search Tree (BST) with an AVL Tree for stable logarithmic performance.
+- Implemented a lazy heap update strategy to reduce duplicate reorder entries.
+- Improved sorted reporting stability for large datasets.
+- Added benchmarking to compare Phase 2 and Phase 3 performance.
+
+## Files
+
+- `Group6_Phase3.py`  
+  Optimized implementation using AVL Tree and lazy heap updates. Includes demo test cases.
+
+- `benchmark_phase3.py`  
+  Benchmark script used to compare runtime performance between Phase 2 and Phase 3.
+
+## How to Run
+
+### Run Phase 3 Demo Tests
+```bash
+python Group6_Phase3.py
